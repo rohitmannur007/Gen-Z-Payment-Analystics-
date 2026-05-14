@@ -1,7 +1,6 @@
-# FamApp Product Analytics
-### End-to-End Data Analytics Portfolio Project
 
-> A complete, production-grade product analytics project built for **FamApp** — a teen payments app operating in India. This project covers everything from synthetic data generation to SQL queries, Python EDA, machine learning (uplift modelling), A/B experiment analysis, and a live interactive web dashboard.
+
+> A complete, production-grade product analytics project built for — a teen payments app operating in India. This project covers everything from synthetic data generation to SQL queries, Python EDA, machine learning (uplift modelling), A/B experiment analysis, and a live interactive web dashboard.
 
 ---
 
